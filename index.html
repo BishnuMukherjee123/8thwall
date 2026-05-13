@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AR Test</title>
+  <script crossorigin="anonymous" src="./external/runtime/runtime.js"></script>
+  <script crossorigin="anonymous" src="./external/xr/xr.js" async="true" data-preload-chunks="slam"></script>
+  <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene
+    xrweb="disableWorldTracking: false"
+    xr-mode-ui="enabled: false"
+    loading-screen="enabled: false"
+    renderer="colorManagement: true">
+
+    <a-assets>
+      <a-asset-item id="myModel" src="./assets/10.glb"></a-asset-item>
+    </a-assets>
+
+    <a-entity
+      id="glb-entity"
+      gltf-model="#myModel"
+      position="0 0 -2"
+      scale="0.3 0.3 0.3"
+      rotation="0 0 0">
+    </a-entity>
+
+    <a-camera position="0 0 0"></a-camera>
+
+  </a-scene>
+
+  <script src="bundle.js"></script>
+</body>
+</html>
