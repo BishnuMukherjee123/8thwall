@@ -19,11 +19,12 @@
       <a-asset-item id="myModel" src="./assets/10.glb"></a-asset-item>
     </a-assets>
 
+    <!-- Bigger, closer model -->
     <a-entity
       id="glb-entity"
       gltf-model="#myModel"
-      position="0 0 -2"
-      scale="0.3 0.3 0.3"
+      position="0 0 -1.5"
+      scale="1.5 1.5 1.5"
       rotation="0 0 0">
     </a-entity>
 
@@ -31,6 +32,7 @@
 
   </a-scene>
 
-  <script src="bundle.js"></script>
+  <!-- Remove this if you want A-Frame only, or keep if you need ECS -->
+  <!-- <script src="bundle.js"></script> -->
 </body>
 </html>
